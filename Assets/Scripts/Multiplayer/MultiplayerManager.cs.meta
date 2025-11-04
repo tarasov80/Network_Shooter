@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: dd69b25664b8a3b459dd658f75a149f1
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - _colyseusSettings: {fileID: 11400000, guid: 98ce2d29f6596a1419dc2d2af157931f, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
